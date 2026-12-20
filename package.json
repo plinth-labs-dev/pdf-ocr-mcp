@@ -1,0 +1,24 @@
+{
+  "name": "pdf-ocr-mcp",
+  "version": "0.1.0",
+  "description": "MCP server and agent skill: OCR scanned PDFs and images into text, Markdown and table rows (invoices, receipts, statements, handwriting in AI mode) via Apify.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "ocr", "pdf", "pdf-to-text", "pdf-to-markdown", "image-to-text", "table-extraction", "invoice", "receipt", "handwriting", "agent-skill", "apify"],
+  "author": "Plinth Labs",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "type": "module",
+  "bin": { "pdf-ocr-mcp": "src/index.js" },
+  "engines": { "node": ">=20" },
+  "files": ["src", "skills", "README.md", "LICENSE"],
+  "mcpName": "io.github.plinth-labs-dev/pdf-ocr-mcp",
+  "repository": { "type": "git", "url": "git+https://github.com/plinth-labs-dev/pdf-ocr-mcp.git" },
+  "homepage": "https://github.com/plinth-labs-dev/pdf-ocr-mcp#readme"
+}
