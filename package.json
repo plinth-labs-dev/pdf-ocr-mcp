@@ -1,6 +1,6 @@
 {
   "name": "pdf-ocr-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server and agent skill: OCR scanned PDFs and images into text, Markdown and table rows (invoices, receipts, statements, handwriting in AI mode) via Apify.",
   "main": "src/index.js",
   "scripts": {

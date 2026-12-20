@@ -7,7 +7,7 @@ import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
 import { z } from 'zod';
 import { runOcr, summarize, shapeItems } from './apify.js';
 
-const server = new McpServer({ name: 'pdf-ocr', version: '0.1.0' });
+const server = new McpServer({ name: 'pdf-ocr', version: '0.1.1' });
 
 server.registerTool(
     'ocr_documents',

@@ -4,13 +4,13 @@
   "title": "PDF & Image OCR",
   "description": "OCR scanned PDFs and images to text, Markdown and table rows; AI mode for handwriting.",
   "repository": { "url": "https://github.com/plinth-labs-dev/pdf-ocr-mcp", "source": "github" },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "icons": [ { "src": "https://raw.githubusercontent.com/plinth-labs-dev/pdf-ocr-mcp/main/assets/icon.png", "mimeType": "image/png", "sizes": ["512x512"] } ],
   "packages": [
     {
       "registryType": "npm",
       "identifier": "pdf-ocr-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": { "type": "stdio" },
       "environmentVariables": [
         { "name": "APIFY_TOKEN", "description": "Apify API token; runs are billed per page to this account", "isRequired": true, "isSecret": true },
